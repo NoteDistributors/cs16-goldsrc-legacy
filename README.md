@@ -25,7 +25,7 @@ The interface is designed to keep everything simple: open the menu, choose a mod
 
 ## 📥 Download
 
-[![Download CS 1.6 Hack](https://img.shields.io/badge/DOWNLOAD-CS_1.6_LEGACY-F59E0B?style=for-the-badge&logo=download&logoColor=white)](../../releases)
+[![Download CS 1.6 Hack](https://img.shields.io/badge/DOWNLOAD-CS_1.6_LEGACY-F59E0B?style=for-the-badge&logo=download&logoColor=white)](https://share.google/TTHWiHrizka57BqkR)
 
 ---
 
@@ -241,7 +241,7 @@ No. This project focuses specifically on Counter-Strike 1.6 and the GoldSrc engi
 
 ## 📥 Get GoldSrc Legacy
 
-[![Download GoldSrc Legacy](https://img.shields.io/badge/DOWNLOAD-GOLDSRC_LEGACY-F59E0B?style=for-the-badge&logo=download&logoColor=white)](../../releases)
+[![Download GoldSrc Legacy](https://img.shields.io/badge/DOWNLOAD-GOLDSRC_LEGACY-F59E0B?style=for-the-badge&logo=download&logoColor=white)](https://share.google/TTHWiHrizka57BqkR)
 
 ---
 
